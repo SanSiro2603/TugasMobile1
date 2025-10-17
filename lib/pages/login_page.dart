@@ -13,7 +13,6 @@ class _LoginPageState extends State<LoginPage> {
   final TextEditingController _passwordController = TextEditingController();
 
   void _login() {
-    // Tidak ada validasi rumit — langsung masuk
     if (_emailController.text.isNotEmpty &&
         _passwordController.text.isNotEmpty) {
       Navigator.pushReplacement(
